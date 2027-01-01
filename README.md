@@ -129,6 +129,7 @@ Below is the comparative breakdown of commercial SaaS affiliate platforms, sorte
 | **[impact.com](https://impact.com/)** | Partnership management for affiliates, creators & influencers | $500/month (Starter tier) | 14-day free trial (Up to 10 active partners) | **$150M+ ARR / $1.5B+ Valuation** |
 | **[Partnerize](https://partnerize.com/)** | Enterprise partnership automation & attribution | $1,000/month base minimum | No free tier; custom platform trial upon demo | **$75M+ Annual Revenue** |
 | **[PartnerStack](https://partnerstack.com/)** | B2B SaaS partner, referral & reseller program ecosystem | $500/month (Essential tier) | 14-day free trial (Limited sandbox access) | **$45M+ ARR / $500M+ Valuation** |
+| **[AffiliList](https://www.affililist.com/submit)** | SaaS Affiliate Directory | Paid ($39 one-time) | Paid ($39 one-time) | SaaS Affiliate Directory |
 | **[Everflow](https://www.everflow.io/)** | Performance marketing & partner tracking infrastructure | $750/month (Includes 50,000 conversions/mo) | 14-day free trial (Full sandbox testing environment) | **$35M+ ARR** |
 | **[TUNE](https://www.tune.com/)** | Customizable affiliate & network tracking software | $899/month (Bootstrap tier, 1M tracking events) | 14-day free trial (Full features, test environment) | **$30M+ ARR** |
 | **[Refersion](https://www.refersion.com/)** | E-commerce affiliate & influencer program management | $119/month (Professional plan, up to 130 orders/mo) | 14-day free trial (Full access up to 50 tracking orders) | **$20M+ ARR** |
